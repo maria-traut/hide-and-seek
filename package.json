@@ -19,14 +19,14 @@
 		"sync:branch": "git fetch origin && git merge --no-commit origin/main && pnpm install"
 	},
 	"devDependencies": {
-		"concurrently": "^10.0.7",
-		"prettier": "^3.10.0"
+		"concurrently": "^10.1.0",
+		"prettier": "^3.10.2"
 	},
-	"packageManager": "pnpm@12.18.0",
+	"packageManager": "pnpm@12.28.0",
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
-			"version": "12.18.0",
+			"version": "12.28.0",
 			"onFail": "download"
 		}
 	}
