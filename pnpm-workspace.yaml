@@ -2,3 +2,5 @@ packages:
   - backend
   - frontend
   - shared
+overrides:
+  engine.io-client>ws: ^8.23.0
