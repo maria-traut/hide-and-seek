@@ -41,7 +41,7 @@
 		"@nestjs/schematics": "^12.0.17",
 		"@nestjs/testing": "^12.6.3",
 		"@types/express": "^5.0.6",
-		"@types/node": "^24.19.4",
+		"@types/node": "^26.6.11",
 		"@types/supertest": "^7.2.1",
 		"eslint": "^9.39.5",
 		"eslint-config-prettier": "^10.2.0",
@@ -56,6 +56,6 @@
 		"vitest": "^5.1.2"
 	},
 	"engines": {
-		"node": "24.x"
+		"node": "26.x"
 	}
 }
